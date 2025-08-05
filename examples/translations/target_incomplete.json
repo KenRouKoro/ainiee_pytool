@@ -1,0 +1,26 @@
+{
+  "common": {
+    "hello": "Hello",
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Home Page"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "form": {
+        "name": "Name",
+        "email": "Email"
+      }
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About"
+  }
+}

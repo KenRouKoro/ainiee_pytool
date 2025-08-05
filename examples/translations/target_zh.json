@@ -1,0 +1,36 @@
+{
+  "common": {
+    "hello": "你好",
+    "goodbye": "再见",
+    "buttons": {
+      "save": "保存",
+      "cancel": "取消",
+      "edit": "编辑"
+    },
+    "messages": {
+      "success": "操作成功",
+      "error": "发生错误"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "首页",
+      "subtitle": "欢迎来到我们的网站",
+      "features": {
+        "feature1": "惊人的功能1",
+        "feature2": "不可思议的功能2"
+      }
+    },
+    "about": {
+      "title": "关于我们",
+      "team": {
+        "title": "我们的团队"
+      }
+    }
+  },
+  "navigation": {
+    "home": "首页",
+    "about": "关于",
+    "contact": "联系"
+  }
+}

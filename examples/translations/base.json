@@ -1,0 +1,65 @@
+{
+  "common": {
+    "hello": "Hello",
+    "goodbye": "Goodbye",
+    "welcome": "Welcome",
+    "buttons": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "edit": "Edit",
+      "submit": "Submit"
+    },
+    "messages": {
+      "success": "Operation successful",
+      "error": "An error occurred",
+      "warning": "Warning message",
+      "info": "Information message"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Home Page",
+      "subtitle": "Welcome to our website",
+      "description": "This is the home page description",
+      "features": {
+        "feature1": "Amazing feature 1",
+        "feature2": "Incredible feature 2",
+        "feature3": "Outstanding feature 3"
+      }
+    },
+    "about": {
+      "title": "About Us",
+      "content": "Learn more about our company",
+      "team": {
+        "title": "Our Team",
+        "description": "Meet our amazing team members"
+      }
+    },
+    "contact": {
+      "title": "Contact Us",
+      "form": {
+        "name": "Name",
+        "email": "Email",
+        "message": "Message",
+        "send": "Send Message"
+      }
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "forms": {
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email",
+      "minLength": "Minimum length is {{count}} characters",
+      "maxLength": "Maximum length is {{count}} characters"
+    }
+  }
+}
